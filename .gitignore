@@ -43,3 +43,8 @@ cache/
 *.zip
 *.tar
 *.gz
+
+# Local only: Claude working rules, candidate (unverified) real-data output, handoffs
+CLAUDE.md
+results/candidate/
+HANDOFF-*.md
